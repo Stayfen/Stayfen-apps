@@ -1,0 +1,9 @@
+# APKs and bundles go in GitHub Releases, never in git
+*.apk
+*.aab
+# signing and secrets never leave the machine
+*.jks
+*.keystore
+key.properties
+.env*
+.DS_Store

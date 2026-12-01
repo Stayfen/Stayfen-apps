@@ -6,6 +6,7 @@ Mobile apps I design, build and ship for the Algerian market. Every app here is 
 |---|---|---|---|---|
 | [**Al-Fath**](alfath/) | Quran, prayer times, adhkar, tasbih and qibla, offline first, Arabic and English | Android (Flutter) | 3.0.3 | [APK](https://github.com/Stayfen/stayfen-apps/releases/tag/alfath-v3.0.3%2B17) |
 | [**Woven Management**](woven-seller/) | The seller app of WovenDZ: open an online store, manage products and orders, see your numbers | Android (Flutter) | 1.0.10 | [APK](https://github.com/Stayfen/stayfen-apps/releases/tag/woven-seller-v1.0.10%2B15) |
+| [**Nacre Cabinet**](nacre-cabinet/) | The clinic app for dentists, by Brandz: patients, appointments, dental chart, reminders and finances, in French | Android (Flutter) | 1.0.0 | [APK](https://github.com/Stayfen/stayfen-apps/releases/tag/nacre-cabinet-v1.0.0%2B1) |
 
 ## How to install
 
